@@ -1,0 +1,63 @@
+# ==============================
+# Système macOS
+# ==============================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ==============================
+# IDE et éditeurs
+# ==============================
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# Android Studio
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ==============================
+# Dépendances et outils
+# ==============================
+node_modules/
+vendor/
+
+# ==============================
+# Fichiers temporaires
+# ==============================
+*.log
+*.tmp
+*.bak
+*.old
+*.orig
+*.temp
+
+# ==============================
+# Archives
+# ==============================
+*.zip
+*.tar
+*.gz
+*.rar
+
+# ==============================
+# Environnement et secrets
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ==============================
+# Fichiers système et sauvegardes
+# ==============================
+Thumbs.db
+Desktop.ini
