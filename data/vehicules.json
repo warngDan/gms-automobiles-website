@@ -83,9 +83,9 @@
     "prix": 18490,
     "couleur": "Rouge",
     "statut": "Disponible",
-    "image": "assets/vehicules/peugeot-308.png",
+    "image": "assets/vehicules/peugeot_308.png",
     "images": [
-      "assets/vehicules/peugeot-308.png"
+      "assets/vehicules/peugeot_308.png"
     ],
     "description": "Visuel et caractéristiques fictifs de démonstration, à remplacer ou confirmer avant publication."
   }
